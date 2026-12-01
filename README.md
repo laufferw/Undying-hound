@@ -59,3 +59,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 37: Kid Leather](chapters/037-kid-leather.md)
 - [Chapter 38: By the Scruff](chapters/038-by-the-scruff.md)
 - [Chapter 39: The Drip-Line](chapters/039-the-drip-line.md)
+- [Chapter 40: Two Ends of the Same Dog](chapters/040-two-ends-of-the-same-dog.md)
