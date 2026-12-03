@@ -61,3 +61,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 39: The Drip-Line](chapters/039-the-drip-line.md)
 - [Chapter 40: Two Ends of the Same Dog](chapters/040-two-ends-of-the-same-dog.md)
 - [Chapter 41: Where the Water Stops](chapters/041-where-the-water-stops.md)
+- [Chapter 42: Onions and Pine Sap](chapters/042-onions-and-pine-sap.md)
