@@ -66,3 +66,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 44: The Lamp Goes First](chapters/044-the-lamp-goes-first.md)
 - [Chapter 45: She Never Called](chapters/045-she-never-called.md)
 - [Chapter 46: Four Hundred and Eleven Favours](chapters/046-four-hundred-and-eleven-favours.md)
+- [Chapter 47: Somebody Inside](chapters/047-somebody-inside.md)
