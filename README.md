@@ -70,3 +70,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 48: Asleep on Purpose](chapters/048-asleep-on-purpose.md)
 - [Chapter 49: The Correct Length](chapters/049-the-correct-length.md)
 - [Chapter 50: Seen Out](chapters/050-seen-out.md)
+- [Chapter 51: Struck Off](chapters/051-struck-off.md)
