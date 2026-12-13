@@ -71,3 +71,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 49: The Correct Length](chapters/049-the-correct-length.md)
 - [Chapter 50: Seen Out](chapters/050-seen-out.md)
 - [Chapter 51: Struck Off](chapters/051-struck-off.md)
+- [Chapter 52: A Place Kept Warm](chapters/052-a-place-kept-warm.md)
