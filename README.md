@@ -75,3 +75,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 53: By a Fire, With a Sausage](chapters/053-by-a-fire-with-a-sausage.md)
 - [Chapter 54: Overmarked](chapters/054-overmarked.md)
 - [Chapter 55: The Edge of the Field](chapters/055-the-edge-of-the-field.md)
+- [Chapter 56: Grey at the Muzzle](chapters/056-grey-at-the-muzzle.md)
