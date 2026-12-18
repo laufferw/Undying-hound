@@ -76,3 +76,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 54: Overmarked](chapters/054-overmarked.md)
 - [Chapter 55: The Edge of the Field](chapters/055-the-edge-of-the-field.md)
 - [Chapter 56: Grey at the Muzzle](chapters/056-grey-at-the-muzzle.md)
+- [Chapter 57: Think About Turnips](chapters/057-think-about-turnips.md)
