@@ -79,3 +79,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 57: Think About Turnips](chapters/057-think-about-turnips.md)
 - [Chapter 58: A Very Good Squirrel](chapters/058-a-very-good-squirrel.md)
 - [Chapter 59: Give It Slack](chapters/059-give-it-slack.md)
+- [Chapter 60: Money in the Silt](chapters/060-money-in-the-silt.md)
