@@ -81,3 +81,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 59: Give It Slack](chapters/059-give-it-slack.md)
 - [Chapter 60: Money in the Silt](chapters/060-money-in-the-silt.md)
 - [Chapter 61: Short Arms](chapters/061-short-arms.md)
+- [Chapter 62: Not in the Boat](chapters/062-not-in-the-boat.md)
