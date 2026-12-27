@@ -85,3 +85,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 63: Older Customs](chapters/063-older-customs.md)
 - [Chapter 64: A Guest at His Own Door](chapters/064-a-guest-at-his-own-door.md)
 - [Chapter 65: Before the Peach](chapters/065-before-the-peach.md)
+- [Chapter 66: The Headland](chapters/066-the-headland.md)
