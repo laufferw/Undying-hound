@@ -87,3 +87,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 65: Before the Peach](chapters/065-before-the-peach.md)
 - [Chapter 66: The Headland](chapters/066-the-headland.md)
 - [Chapter 67: Who's Taking Who](chapters/067-whos-taking-who.md)
+- [Chapter 68: Presently](chapters/068-presently.md)
