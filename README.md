@@ -90,3 +90,4 @@ A serialized xianxia LitRPG about Romeo, a small red-and-white piebald dachshund
 - [Chapter 68: Presently](chapters/068-presently.md)
 - [Chapter 69: Asked Properly](chapters/069-asked-properly.md)
 - [Chapter 70: A Family's Salt](chapters/070-a-familys-salt.md)
+- [Chapter 71: Down to the Clay](chapters/071-down-to-the-clay.md)
